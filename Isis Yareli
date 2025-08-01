@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mensaje 3D Día del Novio</title>
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(to bottom right, #0f0c29, #302b63, #24243e);
+      font-family: 'Segoe UI', sans-serif;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+      perspective: 1000px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 30px 40px;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 20px 30px rgba(0, 0, 0, 0.5);
+      transform: rotateY(10deg) rotateX(5deg);
+      transition: transform 0.5s ease;
+    }
+
+    .card:hover {
+      transform: rotateY(0deg) rotateX(0deg) scale(1.03);
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-bottom: 15px;
+      background: linear-gradient(to right, #ff6a00, #ee0979);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .heart {
+      font-size: 2em;
+      animation: beat 1s infinite;
+      color: #ff4d6d;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Feliz Día del Novio 💫</h1>
+    <p>
+      En este universo lleno de estrellas, tú eres mi planeta favorito.<br>
+      Gracias por existir en mi mundo y por hacerlo más hermoso cada día.
+    </p>
+    <div class="heart">❤️</div>
+  </div>
+</body>
+</html>
